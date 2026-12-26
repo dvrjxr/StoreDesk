@@ -1,7 +1,7 @@
 {
   "updateAvailable": true,
   "updateVersion": "0.1.1",
-  "updateLink": https://www.google.com/,
-  "releaseNotes": "abcd"
+  "updateLink": "https://www.google.com/",
+  "releaseNotes": "abcd",
   "minimumSupportedVersion": "0.1.0"
 }
