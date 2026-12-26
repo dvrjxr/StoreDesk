@@ -1,5 +1,7 @@
 {
-  "updateAvailable": true,
-  "updateVersion": "5.6.4",
-  "updateLink": ""
+  "updateAvailable": false,
+  "updateVersion": "0.1.0",
+  "updateLink": null,
+  "releaseNotes": ""
+  "minimumSupportedVersion": "0.1.0"
 }
